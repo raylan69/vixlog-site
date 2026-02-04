@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Rastreamento - VixLog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="rastreamento.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="logo-area">
+      <div class="logo-texto">
+        <img src="imagens/logo.jpg" alt="VixLog">
+      </div>
+      <span class="logo-nome">VixLog</span>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav class="menu" id="menu">
+      <a href="index.html">Página Inicial</a>
+      <a href="sobre.html">Sobre a VixLog</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="rastreamento.html">Rastreamento</a>
+      <a href="feche-negocio.html">Feche Negócio</a>
+      <a href="vagas.html">Vagas</a>
+      <a href="trabalhe-conosco.html">Trabalhe Conosco</a>
+      <a href="duvidas.html">Dúvidas Frequentes</a>
+      <a href="contato.html">Fale Conosco</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Rastreamento de Carga</h2>
+      <label for="codigo">Código de rastreamento</label>
+      <input type="text" id="codigo" placeholder="Digite o código (ex: VL123)">
+      <button id="botao-rastrear">Rastrear</button>
+
+      <div id="resultado" class="linha-tempo"></div>
+
+      <div id="historico">
+        <h3>Últimos rastreamentos</h3>
+        <ul id="lista-historico"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>VixLog Transportes - Empresa terceirizada de entregas no ES e RJ.</p>
+    <p>0800 777 8495 | <a href="https://mail.google.com/mail/?view=cm&fs=1&to=atendimento.vixlog@gmail.com&su=Atendimento%20VixLog&body=Olá,%20preciso%20de%20atendimento." target="_blank">
+    atendimento.vixlog@gmail.com
+</a>
+</p>
+  </footer>
+
+  <a href="https://wa.me/5521996845317" class="whatsapp" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+</body>
+</html>
